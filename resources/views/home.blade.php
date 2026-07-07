@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,17 +20,15 @@
         </h1>
 
         <div class="flex gap-10">
-            <a href="#" class="hover:text-red-500 transition">
+            <a href="#about" class="hover:text-red-500 transition">
                 About
             </a>
 
-            <a href="#" class="hover:text-red-500 transition">
+            <a href="#projects" class="hover:text-red-500 transition">
                 Projects
             </a>
         </div>
-
     </div>
-
 </nav>
 
 <!-- Hero -->
@@ -44,9 +42,9 @@
         Software Developer
     </p>
 
-    <button class="mt-10 bg-red-500 hover:bg-red-600 px-8 py-3 rounded-xl transition">
-        View My Work
-    </button>
+    <a href="#projects" class="mt-10 inline-block bg-red-500 hover:bg-red-600 px-8 py-3 rounded-xl transition">
+    View My Work
+    </a>
 
 </section>
 
@@ -113,7 +111,7 @@
 
 
 <!-- Projecten -->
-<section class="max-w-6xl mx-auto py-16 px-6">
+<section id = "projects" class="max-w-6xl mx-auto py-16 px-6">
 
     <h2 class="text-4xl font-bold text-center text-red-500 mb-10">
         Mijn Projecten
